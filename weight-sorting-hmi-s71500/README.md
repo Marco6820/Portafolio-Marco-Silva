@@ -46,8 +46,6 @@ Tested in S7-PLCSIM V20 and WinCC Runtime across:
 - Full technical documentation (Spanish) is available in [`docs/Weight_Sorting_Report.pdf`](docs/Weight_Sorting_Report.pdf).
 ```[cite: 4, 5, 6, 7, 8, 11, 12, 13, 14, 15, 16]
 
----
-
 ### Siguiente paso
 1. Crea el repositorio **`weight-sorting-hmi-s71500`** en GitHub, sube el PDF a `docs/`, saca 3–5 capturas del mismo reporte a `images/` y pega ese `README.md`.
 2. Cuando quieras seguir con el segundo proyecto (**FPGA máquina expendedora**, **orugas SolidWorks** o **SQL/POS**), pásame el reporte PDF correspondiente y te armo el siguiente `README.md` igual de limpio.
