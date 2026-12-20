@@ -9,7 +9,7 @@ I focus on **industrial automation, PLC/HMI systems, control & estimation, and d
 
 ### Featured Projects
 
-* **[Automated Weight-Based Part Sorting System (S7-1500 & WinCC HMI)](https://github.com/Marco6820/weight-sorting-hmi-s71500)**  
+* **[Automated Weight-Based Part Sorting System (S7-1500 & WinCC HMI)]([https://github.com/Marco6820/weight-sorting-hmi-s71500](https://github.com/Marco6820/Portafolio-Marco-Silva/tree/main/weight-sorting-hmi-s71500))**  
   Modular Ladder (`LAD`) conveyor sorting system simulated in **Siemens TIA Portal V20**, **S7-PLCSIM V20**, and **WinCC (KTP700 Basic PN)** featuring 4–20 mA analog scaling, manual `JOG` mode, and latched `E-STOP` fault handling.
 
 * **[Kalman Filter for DC Motor State & Load Torque Estimation](https://github.com/Marco6820/kalman-filter-dc-motor-digital-twin)**  
